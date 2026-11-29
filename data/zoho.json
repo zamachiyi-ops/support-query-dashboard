@@ -2,11 +2,11 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-11-28T20:49:36.737Z",
+  "last_synced": "2026-11-29T01:56:15.690Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-09-30",
-    "to": "2026-11-28"
+    "from": "2026-10-01",
+    "to": "2026-11-29"
   },
   "categories": [
     "Brand Customer Care",
@@ -31,36 +31,9 @@
     "Documentation",
     "Bug Report",
     "Invoices and Statement Requests",
-    "Other",
-    "Reporting"
+    "Other"
   ],
   "daily": {
-    "2026-09-30": {
-      "Brand Customer Care": 2,
-      "Delivery Provider": 1,
-      "EVouchers": 0,
-      "Accounts": 0,
-      "General": 10,
-      "Printer": 5,
-      "Reports": 2,
-      "Menu": 0,
-      "Non-Payswitch Queries": 0,
-      "OrderUp": 0,
-      "Payswitch Queries": 2,
-      "POS": 0,
-      "Outlet Settings": 10,
-      "Sales Query": 0,
-      "Dashboard": 6,
-      "Switchboard": 0,
-      "System issue": 0,
-      "PaySwitch": 1,
-      "Restaurants": 0,
-      "Documentation": 0,
-      "Bug Report": 0,
-      "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 1
-    },
     "2026-10-01": {
       "Brand Customer Care": 3,
       "Delivery Provider": 2,
@@ -84,8 +57,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 1,
-      "Reporting": 0
+      "Other": 1
     },
     "2026-10-02": {
       "Brand Customer Care": 1,
@@ -110,8 +82,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-03": {
       "Brand Customer Care": 1,
@@ -136,8 +107,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-04": {
       "Brand Customer Care": 0,
@@ -162,8 +132,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-05": {
       "Brand Customer Care": 1,
@@ -188,8 +157,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-06": {
       "Brand Customer Care": 0,
@@ -214,8 +182,7 @@
       "Documentation": 0,
       "Bug Report": 1,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-07": {
       "Brand Customer Care": 3,
@@ -240,8 +207,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-08": {
       "Brand Customer Care": 6,
@@ -266,8 +232,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-09": {
       "Brand Customer Care": 2,
@@ -292,8 +257,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-10": {
       "Brand Customer Care": 0,
@@ -318,8 +282,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-11": {
       "Brand Customer Care": 0,
@@ -344,8 +307,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-12": {
       "Brand Customer Care": 2,
@@ -370,8 +332,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-13": {
       "Brand Customer Care": 3,
@@ -396,8 +357,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-14": {
       "Brand Customer Care": 7,
@@ -422,8 +382,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 1,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-15": {
       "Brand Customer Care": 6,
@@ -448,8 +407,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-16": {
       "Brand Customer Care": 4,
@@ -474,8 +432,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-17": {
       "Brand Customer Care": 0,
@@ -500,8 +457,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-18": {
       "Brand Customer Care": 2,
@@ -526,8 +482,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-19": {
       "Brand Customer Care": 4,
@@ -552,8 +507,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-20": {
       "Brand Customer Care": 3,
@@ -578,8 +532,7 @@
       "Documentation": 1,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-21": {
       "Brand Customer Care": 7,
@@ -604,8 +557,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-22": {
       "Brand Customer Care": 3,
@@ -630,8 +582,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-23": {
       "Brand Customer Care": 4,
@@ -656,8 +607,7 @@
       "Documentation": 0,
       "Bug Report": 1,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-24": {
       "Brand Customer Care": 4,
@@ -682,8 +632,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-25": {
       "Brand Customer Care": 1,
@@ -708,8 +657,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-26": {
       "Brand Customer Care": 9,
@@ -734,8 +682,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-27": {
       "Brand Customer Care": 0,
@@ -760,8 +707,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-28": {
       "Brand Customer Care": 2,
@@ -786,8 +732,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-29": {
       "Brand Customer Care": 3,
@@ -812,8 +757,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-30": {
       "Brand Customer Care": 6,
@@ -838,8 +782,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-10-31": {
       "Brand Customer Care": 5,
@@ -864,8 +807,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-01": {
       "Brand Customer Care": 3,
@@ -890,8 +832,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-02": {
       "Brand Customer Care": 1,
@@ -916,8 +857,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-03": {
       "Brand Customer Care": 5,
@@ -942,8 +882,7 @@
       "Documentation": 1,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-04": {
       "Brand Customer Care": 6,
@@ -968,8 +907,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-05": {
       "Brand Customer Care": 4,
@@ -994,8 +932,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-06": {
       "Brand Customer Care": 2,
@@ -1020,8 +957,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-07": {
       "Brand Customer Care": 3,
@@ -1046,8 +982,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-08": {
       "Brand Customer Care": 1,
@@ -1072,8 +1007,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-09": {
       "Brand Customer Care": 4,
@@ -1098,8 +1032,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-10": {
       "Brand Customer Care": 1,
@@ -1124,8 +1057,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-11": {
       "Brand Customer Care": 3,
@@ -1150,8 +1082,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-12": {
       "Brand Customer Care": 6,
@@ -1176,8 +1107,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-13": {
       "Brand Customer Care": 3,
@@ -1202,8 +1132,7 @@
       "Documentation": 1,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-14": {
       "Brand Customer Care": 1,
@@ -1228,8 +1157,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-15": {
       "Brand Customer Care": 0,
@@ -1254,8 +1182,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-16": {
       "Brand Customer Care": 3,
@@ -1280,8 +1207,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-17": {
       "Brand Customer Care": 5,
@@ -1306,8 +1232,7 @@
       "Documentation": 1,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-18": {
       "Brand Customer Care": 4,
@@ -1332,8 +1257,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-19": {
       "Brand Customer Care": 10,
@@ -1358,8 +1282,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-20": {
       "Brand Customer Care": 1,
@@ -1384,8 +1307,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-21": {
       "Brand Customer Care": 3,
@@ -1410,8 +1332,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-22": {
       "Brand Customer Care": 0,
@@ -1436,8 +1357,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-23": {
       "Brand Customer Care": 2,
@@ -1462,8 +1382,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-24": {
       "Brand Customer Care": 0,
@@ -1488,8 +1407,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-25": {
       "Brand Customer Care": 7,
@@ -1514,8 +1432,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-26": {
       "Brand Customer Care": 8,
@@ -1540,8 +1457,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-27": {
       "Brand Customer Care": 12,
@@ -1566,8 +1482,7 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
     },
     "2026-11-28": {
       "Brand Customer Care": 2,
@@ -1592,24 +1507,35 @@
       "Documentation": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0,
-      "Other": 0,
-      "Reporting": 0
+      "Other": 0
+    },
+    "2026-11-29": {
+      "Brand Customer Care": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Accounts": 0,
+      "General": 0,
+      "Printer": 0,
+      "Reports": 0,
+      "Menu": 0,
+      "Non-Payswitch Queries": 0,
+      "OrderUp": 0,
+      "Payswitch Queries": 0,
+      "POS": 0,
+      "Outlet Settings": 0,
+      "Sales Query": 0,
+      "Dashboard": 0,
+      "Switchboard": 0,
+      "System issue": 0,
+      "PaySwitch": 0,
+      "Restaurants": 0,
+      "Documentation": 0,
+      "Bug Report": 0,
+      "Invoices and Statement Requests": 0,
+      "Other": 0
     }
   },
   "subcategory_daily": {
-    "2026-09-30": {
-      "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 5,
-      "Printer | GSM Printer > RAM Collection": 2,
-      "Dashboard | Self Service > Out of Stock": 4,
-      "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 2,
-      "Printer | GSM Printer > Fault": 3,
-      "Dashboard | Self Service > Access Request": 1,
-      "PaySwitch | PaySwitch > Online Payment Query": 1,
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 1,
-      "Outlet Settings | Restaurant Updates > Trading Times": 3,
-      "Reporting | Reporting > YUMBI Reports": 1,
-      "Dashboard | Self Service > Enablement/Disablement": 1
-    },
     "2026-10-01": {
       "Dashboard | Self Service > User Management": 1,
       "Outlet Settings | Restaurant Updates > Trading Times": 3,
@@ -2207,7 +2133,6 @@
     }
   },
   "not_categorised_daily": {
-    "2026-09-30": 4,
     "2026-10-01": 4,
     "2026-10-02": 4,
     "2026-10-03": 4,
