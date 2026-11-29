@@ -1,7 +1,7 @@
 {
   "source": "Call log",
   "measure": "Calls logged on the call disposition form (one call counts once)",
-  "last_synced": "2026-11-29T10:17:53.412Z",
+  "last_synced": "2026-11-29T18:51:56.049Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-01",
@@ -1149,8 +1149,8 @@
       "Feedback About YUMBI": 0
     },
     "2026-11-29": {
-      "POS": 0,
-      "Dashboard": 0,
+      "POS": 1,
+      "Dashboard": 1,
       "Outlet Settings": 0,
       "Menu": 0,
       "Orders": 0,
@@ -1158,7 +1158,7 @@
       "Non-Payswitch Queries": 0,
       "Delivery Provider": 0,
       "EVouchers": 0,
-      "Printer": 0,
+      "Printer": 1,
       "Switchboard": 0,
       "VoIP": 0,
       "Reports": 0,
@@ -1833,6 +1833,11 @@
     "2026-11-28": {
       "Dashboard | Store Settings": 1,
       "Orders | Order Details Confirmation": 1
+    },
+    "2026-11-29": {
+      "Dashboard | Store Settings": 1,
+      "POS | POS report": 1,
+      "Printer | Printer troubleshooting": 1
     }
   },
   "unmapped_queries": {}
