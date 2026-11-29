@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-11-29T01:56:15.690Z",
+  "last_synced": "2026-11-29T10:04:41.932Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-01",
@@ -1489,8 +1489,8 @@
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 3,
-      "Printer": 2,
+      "General": 4,
+      "Printer": 1,
       "Reports": 0,
       "Menu": 0,
       "Non-Payswitch Queries": 0,
@@ -1510,12 +1510,12 @@
       "Other": 0
     },
     "2026-11-29": {
-      "Brand Customer Care": 0,
+      "Brand Customer Care": 1,
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
-      "Printer": 0,
+      "General": 1,
+      "Printer": 1,
       "Reports": 0,
       "Menu": 0,
       "Non-Payswitch Queries": 0,
@@ -1524,7 +1524,7 @@
       "POS": 0,
       "Outlet Settings": 0,
       "Sales Query": 0,
-      "Dashboard": 0,
+      "Dashboard": 1,
       "Switchboard": 0,
       "System issue": 0,
       "PaySwitch": 0,
@@ -2127,9 +2127,12 @@
     },
     "2026-11-28": {
       "Dashboard | Self Service > Out of Stock": 6,
-      "Printer | GSM Printer > Fault": 1,
       "Outlet Settings | Restaurant Updates > Trading Times": 1,
       "Printer | GSM Printer > Enablement": 1
+    },
+    "2026-11-29": {
+      "Dashboard | Self Service > Out of Stock": 1,
+      "Printer | GSM Printer > RAM Collection": 1
     }
   },
   "not_categorised_daily": {
@@ -2191,6 +2194,7 @@
     "2026-11-25": 9,
     "2026-11-26": 12,
     "2026-11-27": 10,
-    "2026-11-28": 15
+    "2026-11-28": 6,
+    "2026-11-29": 5
   }
 }
