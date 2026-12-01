@@ -1,7 +1,7 @@
 {
   "source": "Call log",
   "measure": "Calls logged on the call disposition form (one call counts once)",
-  "last_synced": "2026-11-30T23:41:34.739Z",
+  "last_synced": "2026-12-01T12:13:11.773Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-03",
@@ -1149,21 +1149,21 @@
       "Feedback About YUMBI": 0
     },
     "2026-12-01": {
-      "POS": 0,
-      "Dashboard": 0,
-      "Outlet Settings": 0,
+      "POS": 1,
+      "Dashboard": 1,
+      "Outlet Settings": 1,
       "Menu": 0,
       "Orders": 0,
       "Payswitch Queries": 0,
       "Non-Payswitch Queries": 0,
       "Delivery Provider": 0,
-      "EVouchers": 0,
-      "Printer": 0,
-      "Switchboard": 0,
+      "EVouchers": 1,
+      "Printer": 2,
+      "Switchboard": 3,
       "VoIP": 0,
       "Reports": 0,
       "Accounts": 0,
-      "Sales Query": 0,
+      "Sales Query": 1,
       "System issue": 0,
       "Feedback About YUMBI": 0
     }
@@ -1839,6 +1839,17 @@
       "Printer | Query on how the printer works": 1,
       "Switchboard | CC Settings Query": 1,
       "Switchboard | On boarding": 1
+    },
+    "2026-12-01": {
+      "Dashboard | Store Settings": 1,
+      "EVouchers | Wigroup code": 1,
+      "Outlet Settings | Custom Delivery Zones": 1,
+      "POS | How to Capture Order": 1,
+      "Printer | RAM Collection/Delivery Query": 1,
+      "Printer | Replacement Request": 1,
+      "Sales Query | Change of ownership": 1,
+      "Switchboard | CC Settings Query": 2,
+      "Switchboard | On-Boarding Follow Up": 1
     }
   },
   "unmapped_queries": {}
