@@ -1,11 +1,11 @@
 {
   "source": "Call log",
   "measure": "Calls logged on the call disposition form (one call counts once)",
-  "last_synced": "2026-12-02T10:54:58.301Z",
+  "last_synced": "2026-12-03T13:19:45.034Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-04",
-    "to": "2026-12-02"
+    "from": "2026-10-05",
+    "to": "2026-12-03"
   },
   "categories": [
     "POS",
@@ -27,25 +27,6 @@
     "Feedback About YUMBI"
   ],
   "daily": {
-    "2026-10-04": {
-      "POS": 0,
-      "Dashboard": 1,
-      "Outlet Settings": 0,
-      "Menu": 2,
-      "Orders": 1,
-      "Payswitch Queries": 0,
-      "Non-Payswitch Queries": 0,
-      "Delivery Provider": 0,
-      "EVouchers": 0,
-      "Printer": 0,
-      "Switchboard": 0,
-      "VoIP": 0,
-      "Reports": 0,
-      "Accounts": 0,
-      "Sales Query": 0,
-      "System issue": 0,
-      "Feedback About YUMBI": 0
-    },
     "2026-10-05": {
       "POS": 1,
       "Dashboard": 2,
@@ -1149,32 +1130,45 @@
       "Feedback About YUMBI": 0
     },
     "2026-12-02": {
-      "POS": 1,
-      "Dashboard": 0,
+      "POS": 2,
+      "Dashboard": 1,
       "Outlet Settings": 0,
-      "Menu": 1,
-      "Orders": 1,
-      "Payswitch Queries": 0,
-      "Non-Payswitch Queries": 0,
+      "Menu": 3,
+      "Orders": 2,
+      "Payswitch Queries": 1,
+      "Non-Payswitch Queries": 1,
       "Delivery Provider": 0,
-      "EVouchers": 0,
-      "Printer": 0,
+      "EVouchers": 2,
+      "Printer": 3,
       "Switchboard": 1,
       "VoIP": 0,
       "Reports": 0,
       "Accounts": 0,
-      "Sales Query": 1,
+      "Sales Query": 2,
+      "System issue": 0,
+      "Feedback About YUMBI": 0
+    },
+    "2026-12-03": {
+      "POS": 2,
+      "Dashboard": 1,
+      "Outlet Settings": 1,
+      "Menu": 1,
+      "Orders": 0,
+      "Payswitch Queries": 0,
+      "Non-Payswitch Queries": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Printer": 2,
+      "Switchboard": 0,
+      "VoIP": 0,
+      "Reports": 0,
+      "Accounts": 0,
+      "Sales Query": 0,
       "System issue": 0,
       "Feedback About YUMBI": 0
     }
   },
   "subquery_daily": {
-    "2026-10-04": {
-      "Dashboard | Store Settings": 1,
-      "Menu | Item Removal": 1,
-      "Menu | Out of Stock": 1,
-      "Orders | Order Details Confirmation": 1
-    },
     "2026-10-05": {
       "Accounts | Documentation": 2,
       "Dashboard | Order History/Refunds": 1,
@@ -1850,11 +1844,29 @@
       "Switchboard | On-Boarding Follow Up": 1
     },
     "2026-12-02": {
+      "Dashboard | Store Settings": 1,
+      "EVouchers | Voucher information": 1,
+      "EVouchers | Wigroup code": 1,
+      "Menu | Item Query": 1,
+      "Menu | Item Removal": 1,
       "Menu | Price issue": 1,
-      "Orders | Order Details Confirmation": 1,
-      "POS | POS report": 1,
+      "Non-Payswitch Queries | Payfast:Failed Order Refund Query": 1,
+      "Orders | Order Details Confirmation": 2,
+      "POS | POS report": 2,
+      "Payswitch Queries | Failed Order Refund Query": 1,
+      "Printer | Printer troubleshooting": 3,
+      "Sales Query | Change of ownership": 1,
       "Sales Query | New lead": 1,
       "Switchboard | Softphone Link": 1
+    },
+    "2026-12-03": {
+      "Dashboard | Campaign Related Query": 1,
+      "Menu | Price issue": 1,
+      "Outlet Settings | Delivery zones settings update": 1,
+      "POS | How to Capture Order": 1,
+      "POS | POS report": 1,
+      "Printer | Query on how the printer works": 1,
+      "Printer | Replacement Request": 1
     }
   },
   "unmapped_queries": {}
