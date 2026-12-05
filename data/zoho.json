@@ -2,11 +2,11 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-04T18:52:45.458Z",
+  "last_synced": "2026-12-05T01:39:30.748Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-06",
-    "to": "2026-12-04"
+    "from": "2026-10-07",
+    "to": "2026-12-05"
   },
   "categories": [
     "Brand Customer Care",
@@ -34,31 +34,6 @@
     "Invoices and Statement Requests"
   ],
   "daily": {
-    "2026-10-06": {
-      "Brand Customer Care": 0,
-      "Delivery Provider": 1,
-      "EVouchers": 2,
-      "Accounts": 0,
-      "General": 10,
-      "Printer": 3,
-      "Reports": 1,
-      "Menu": 1,
-      "Non-Payswitch Queries": 0,
-      "OrderUp": 0,
-      "Payswitch Queries": 0,
-      "POS": 1,
-      "Outlet Settings": 2,
-      "Sales Query": 0,
-      "Dashboard": 7,
-      "Switchboard": 0,
-      "System issue": 3,
-      "Restaurants": 0,
-      "PaySwitch": 0,
-      "Documentation": 0,
-      "Other": 0,
-      "Bug Report": 1,
-      "Invoices and Statement Requests": 0
-    },
     "2026-10-07": {
       "Brand Customer Care": 3,
       "Delivery Provider": 9,
@@ -1533,20 +1508,34 @@
       "Other": 0,
       "Bug Report": 0,
       "Invoices and Statement Requests": 0
+    },
+    "2026-12-05": {
+      "Brand Customer Care": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Accounts": 0,
+      "General": 0,
+      "Printer": 0,
+      "Reports": 0,
+      "Menu": 0,
+      "Non-Payswitch Queries": 0,
+      "OrderUp": 0,
+      "Payswitch Queries": 0,
+      "POS": 0,
+      "Outlet Settings": 0,
+      "Sales Query": 0,
+      "Dashboard": 0,
+      "Switchboard": 0,
+      "System issue": 0,
+      "Restaurants": 0,
+      "PaySwitch": 0,
+      "Documentation": 0,
+      "Other": 0,
+      "Bug Report": 0,
+      "Invoices and Statement Requests": 0
     }
   },
   "subcategory_daily": {
-    "2026-10-06": {
-      "Dashboard | Self Service > Access Request": 2,
-      "Dashboard | Self Service > Out of Stock": 4,
-      "POS | POS Integration > Munch": 1,
-      "Delivery Provider | Delivery Integration > Uber Direct": 1,
-      "Dashboard | Self Service > Refunds": 1,
-      "EVouchers | eVouchers > YUMBI": 2,
-      "Printer | GSM Printer > Fault": 2,
-      "Printer | GSM Printer > Enablement": 1,
-      "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 2
-    },
     "2026-10-07": {
       "Dashboard | Self Service > Out of Stock": 6,
       "PaySwitch | PaySwitch > Online Payment Query": 1,
@@ -2144,7 +2133,6 @@
     }
   },
   "not_categorised_daily": {
-    "2026-10-06": 5,
     "2026-10-07": 4,
     "2026-10-08": 6,
     "2026-10-09": 5,
