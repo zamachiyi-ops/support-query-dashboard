@@ -1,11 +1,11 @@
 {
   "source": "Call log",
   "measure": "Calls logged on the call disposition form (one call counts once)",
-  "last_synced": "2026-12-04T17:25:29.090Z",
+  "last_synced": "2026-12-05T00:10:34.693Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-06",
-    "to": "2026-12-04"
+    "from": "2026-10-07",
+    "to": "2026-12-05"
   },
   "categories": [
     "POS",
@@ -27,25 +27,6 @@
     "Feedback About YUMBI"
   ],
   "daily": {
-    "2026-10-06": {
-      "POS": 1,
-      "Dashboard": 3,
-      "Outlet Settings": 3,
-      "Menu": 1,
-      "Orders": 0,
-      "Payswitch Queries": 0,
-      "Non-Payswitch Queries": 0,
-      "Delivery Provider": 2,
-      "EVouchers": 3,
-      "Printer": 3,
-      "Switchboard": 0,
-      "VoIP": 0,
-      "Reports": 0,
-      "Accounts": 0,
-      "Sales Query": 2,
-      "System issue": 0,
-      "Feedback About YUMBI": 0
-    },
     "2026-10-07": {
       "POS": 3,
       "Dashboard": 8,
@@ -1166,21 +1147,28 @@
       "Sales Query": 0,
       "System issue": 1,
       "Feedback About YUMBI": 0
+    },
+    "2026-12-05": {
+      "POS": 0,
+      "Dashboard": 0,
+      "Outlet Settings": 0,
+      "Menu": 0,
+      "Orders": 0,
+      "Payswitch Queries": 0,
+      "Non-Payswitch Queries": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Printer": 0,
+      "Switchboard": 0,
+      "VoIP": 0,
+      "Reports": 0,
+      "Accounts": 0,
+      "Sales Query": 0,
+      "System issue": 0,
+      "Feedback About YUMBI": 0
     }
   },
   "subquery_daily": {
-    "2026-10-06": {
-      "Dashboard | Out of Stock Script Request": 1,
-      "Dashboard | Store Settings": 2,
-      "Delivery Provider | Delivery Tribe": 2,
-      "EVouchers | Wigroup code": 3,
-      "Menu | Item Query": 1,
-      "Outlet Settings | Delivery zones settings update": 3,
-      "POS | General": 1,
-      "Printer | Printer troubleshooting": 1,
-      "Printer | Query on how the printer works": 2,
-      "Sales Query | New lead": 2
-    },
     "2026-10-07": {
       "Accounts | Documentation": 1,
       "Dashboard | Access request": 1,
