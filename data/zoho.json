@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-06T10:07:57.307Z",
+  "last_synced": "2026-12-06T19:08:06.547Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-08",
@@ -1489,7 +1489,7 @@
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
+      "General": 2,
       "Printer": 0,
       "Reports": 0,
       "Menu": 0,
@@ -1514,8 +1514,8 @@
       "Delivery Provider": 1,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 1,
-      "Printer": 0,
+      "General": 2,
+      "Printer": 1,
       "Reports": 0,
       "Menu": 0,
       "Non-Payswitch Queries": 0,
@@ -1524,7 +1524,7 @@
       "POS": 0,
       "Outlet Settings": 0,
       "Sales Query": 0,
-      "Dashboard": 1,
+      "Dashboard": 11,
       "Switchboard": 0,
       "System issue": 0,
       "Restaurants": 0,
@@ -2121,7 +2121,8 @@
       "Dashboard | Self Service > Out of Stock": 4
     },
     "2026-12-06": {
-      "Dashboard | Self Service > Out of Stock": 1,
+      "Dashboard | Self Service > Out of Stock": 11,
+      "Printer | GSM Printer > Fault": 1,
       "Delivery Provider | Delivery Integration > Delivery Tribe": 1
     }
   },
@@ -2184,7 +2185,7 @@
     "2026-12-02": 4,
     "2026-12-03": 4,
     "2026-12-04": 4,
-    "2026-12-05": 6,
-    "2026-12-06": 5
+    "2026-12-05": 4,
+    "2026-12-06": 7
   }
 }
