@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-08T23:58:29.841Z",
+  "last_synced": "2026-12-09T10:45:33.089Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-11",
@@ -1487,19 +1487,19 @@
     "2026-12-08": {
       "Brand Customer Care": 5,
       "Delivery Provider": 6,
-      "EVouchers": 0,
+      "EVouchers": 1,
       "Accounts": 0,
-      "General": 6,
+      "General": 8,
       "Printer": 2,
       "Reports": 0,
-      "Menu": 3,
+      "Menu": 4,
       "Non-Payswitch Queries": 0,
       "OrderUp": 0,
       "Payswitch Queries": 0,
       "POS": 1,
       "Outlet Settings": 6,
       "Sales Query": 0,
-      "Dashboard": 4,
+      "Dashboard": 5,
       "Switchboard": 0,
       "System issue": 0,
       "Restaurants": 1,
@@ -1511,20 +1511,20 @@
     },
     "2026-12-09": {
       "Brand Customer Care": 0,
-      "Delivery Provider": 0,
+      "Delivery Provider": 2,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
+      "General": 3,
       "Printer": 0,
-      "Reports": 0,
-      "Menu": 0,
+      "Reports": 1,
+      "Menu": 2,
       "Non-Payswitch Queries": 0,
       "OrderUp": 0,
       "Payswitch Queries": 0,
       "POS": 0,
-      "Outlet Settings": 0,
+      "Outlet Settings": 1,
       "Sales Query": 0,
-      "Dashboard": 0,
+      "Dashboard": 4,
       "Switchboard": 0,
       "System issue": 0,
       "Restaurants": 0,
@@ -2109,14 +2109,21 @@
       "Delivery Provider | Delivery Integration > Delivery Tribe": 4
     },
     "2026-12-08": {
+      "Dashboard | Self Service > Delivery Zone Management": 1,
       "Printer | GSM Printer > Fault": 2,
       "Outlet Settings | Restaurant Updates > Trading Times": 4,
       "Delivery Provider | Delivery Integration > Delivery Tribe": 6,
+      "EVouchers | eVouchers > WiGroup": 1,
       "Dashboard | Self Service > Out of Stock": 4,
       "Outlet Settings | Restaurant Updates > Payment Methods": 1,
       "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 1,
       "Restaurants | Restaurants > Configurations": 1,
       "POS | POS Integration > Aura": 1
+    },
+    "2026-12-09": {
+      "Outlet Settings | Restaurant Updates > Trading Times": 1,
+      "Delivery Provider | Delivery Integration > Delivery Tribe": 2,
+      "Dashboard | Self Service > Out of Stock": 4
     }
   },
   "not_categorised_daily": {
@@ -2178,6 +2185,7 @@
     "2026-12-05": 4,
     "2026-12-06": 4,
     "2026-12-07": 16,
-    "2026-12-08": 16
+    "2026-12-08": 9,
+    "2026-12-09": 14
   }
 }
