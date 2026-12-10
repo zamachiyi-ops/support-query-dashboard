@@ -2,11 +2,11 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-09T10:45:33.089Z",
+  "last_synced": "2026-12-10T01:23:10.150Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-11",
-    "to": "2026-12-09"
+    "from": "2026-10-12",
+    "to": "2026-12-10"
   },
   "categories": [
     "Brand Customer Care",
@@ -34,31 +34,6 @@
     "Invoices and Statement Requests"
   ],
   "daily": {
-    "2026-10-11": {
-      "Brand Customer Care": 0,
-      "Delivery Provider": 1,
-      "EVouchers": 1,
-      "Accounts": 0,
-      "General": 2,
-      "Printer": 1,
-      "Reports": 0,
-      "Menu": 0,
-      "Non-Payswitch Queries": 0,
-      "OrderUp": 0,
-      "Payswitch Queries": 0,
-      "POS": 0,
-      "Outlet Settings": 0,
-      "Sales Query": 0,
-      "Dashboard": 4,
-      "Switchboard": 0,
-      "System issue": 0,
-      "Restaurants": 0,
-      "PaySwitch": 1,
-      "Documentation": 0,
-      "Other": 0,
-      "Bug Report": 0,
-      "Invoices and Statement Requests": 0
-    },
     "2026-10-12": {
       "Brand Customer Care": 2,
       "Delivery Provider": 0,
@@ -1477,7 +1452,7 @@
       "Dashboard": 16,
       "Switchboard": 1,
       "System issue": 0,
-      "Restaurants": 2,
+      "Restaurants": 1,
       "PaySwitch": 0,
       "Documentation": 0,
       "Other": 0,
@@ -1486,10 +1461,10 @@
     },
     "2026-12-08": {
       "Brand Customer Care": 5,
-      "Delivery Provider": 6,
+      "Delivery Provider": 7,
       "EVouchers": 1,
       "Accounts": 0,
-      "General": 8,
+      "General": 7,
       "Printer": 2,
       "Reports": 0,
       "Menu": 4,
@@ -1510,21 +1485,46 @@
       "Invoices and Statement Requests": 0
     },
     "2026-12-09": {
-      "Brand Customer Care": 0,
-      "Delivery Provider": 2,
+      "Brand Customer Care": 2,
+      "Delivery Provider": 4,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 3,
-      "Printer": 0,
+      "General": 9,
+      "Printer": 2,
       "Reports": 1,
-      "Menu": 2,
+      "Menu": 1,
+      "Non-Payswitch Queries": 0,
+      "OrderUp": 0,
+      "Payswitch Queries": 0,
+      "POS": 1,
+      "Outlet Settings": 8,
+      "Sales Query": 0,
+      "Dashboard": 15,
+      "Switchboard": 2,
+      "System issue": 0,
+      "Restaurants": 0,
+      "PaySwitch": 0,
+      "Documentation": 0,
+      "Other": 0,
+      "Bug Report": 0,
+      "Invoices and Statement Requests": 0
+    },
+    "2026-12-10": {
+      "Brand Customer Care": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Accounts": 0,
+      "General": 0,
+      "Printer": 0,
+      "Reports": 0,
+      "Menu": 0,
       "Non-Payswitch Queries": 0,
       "OrderUp": 0,
       "Payswitch Queries": 0,
       "POS": 0,
-      "Outlet Settings": 1,
+      "Outlet Settings": 0,
       "Sales Query": 0,
-      "Dashboard": 4,
+      "Dashboard": 0,
       "Switchboard": 0,
       "System issue": 0,
       "Restaurants": 0,
@@ -1536,14 +1536,6 @@
     }
   },
   "subcategory_daily": {
-    "2026-10-11": {
-      "PaySwitch | PaySwitch > Online Payment Query": 1,
-      "Dashboard | Self Service > Refunds": 1,
-      "Printer | GSM Printer > RAM Collection": 1,
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 1,
-      "Dashboard | Self Service > Out of Stock": 3,
-      "EVouchers | eVouchers > YUMBI": 1
-    },
     "2026-10-12": {
       "POS | POS Integration > Aura": 3,
       "Restaurants | Restaurants > Configurations": 3,
@@ -2102,7 +2094,7 @@
       "Outlet Settings | Restaurant Updates > Trading Times": 1,
       "Printer | GSM Printer > Fault": 4,
       "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 1,
-      "Restaurants | Restaurants > Configurations": 2,
+      "Restaurants | Restaurants > Configurations": 1,
       "Printer | GSM Printer > Replacement": 1,
       "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 1,
       "Outlet Settings | Restaurant Updates > Contacts": 1,
@@ -2116,18 +2108,23 @@
       "EVouchers | eVouchers > WiGroup": 1,
       "Dashboard | Self Service > Out of Stock": 4,
       "Outlet Settings | Restaurant Updates > Payment Methods": 1,
+      "Delivery Provider | Delivery Integration > Skedadel": 1,
       "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 1,
       "Restaurants | Restaurants > Configurations": 1,
       "POS | POS Integration > Aura": 1
     },
     "2026-12-09": {
-      "Outlet Settings | Restaurant Updates > Trading Times": 1,
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 2,
-      "Dashboard | Self Service > Out of Stock": 4
+      "Dashboard | Self Service > Out of Stock": 15,
+      "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 1,
+      "Delivery Provider | Delivery Integration > Delivery Tribe": 4,
+      "Outlet Settings | Restaurant Updates > Trading Times": 3,
+      "POS | POS Integration > Munch": 1,
+      "Printer | GSM Printer > Fault": 2,
+      "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 3,
+      "Outlet Settings | Restaurant Updates > Contacts": 1
     }
   },
   "not_categorised_daily": {
-    "2026-10-11": 5,
     "2026-10-12": 5,
     "2026-10-13": 6,
     "2026-10-14": 6,
@@ -2185,7 +2182,8 @@
     "2026-12-05": 4,
     "2026-12-06": 4,
     "2026-12-07": 16,
-    "2026-12-08": 9,
-    "2026-12-09": 14
+    "2026-12-08": 10,
+    "2026-12-09": 10,
+    "2026-12-10": 1
   }
 }
