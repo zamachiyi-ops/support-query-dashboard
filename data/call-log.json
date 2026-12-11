@@ -1,11 +1,11 @@
 {
   "source": "Call log",
   "measure": "Calls logged on the call disposition form (one call counts once)",
-  "last_synced": "2026-12-10T18:57:11.825Z",
+  "last_synced": "2026-12-11T09:42:14.453Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-12",
-    "to": "2026-12-10"
+    "from": "2026-10-13",
+    "to": "2026-12-11"
   },
   "categories": [
     "POS",
@@ -27,25 +27,6 @@
     "Feedback About YUMBI"
   ],
   "daily": {
-    "2026-10-12": {
-      "POS": 2,
-      "Dashboard": 1,
-      "Outlet Settings": 0,
-      "Menu": 0,
-      "Orders": 1,
-      "Payswitch Queries": 0,
-      "Non-Payswitch Queries": 1,
-      "Delivery Provider": 0,
-      "EVouchers": 1,
-      "Printer": 1,
-      "Switchboard": 1,
-      "VoIP": 0,
-      "Reports": 0,
-      "Accounts": 3,
-      "Sales Query": 0,
-      "System issue": 1,
-      "Feedback About YUMBI": 0
-    },
     "2026-10-13": {
       "POS": 1,
       "Dashboard": 4,
@@ -1166,20 +1147,28 @@
       "Sales Query": 0,
       "System issue": 0,
       "Feedback About YUMBI": 0
+    },
+    "2026-12-11": {
+      "POS": 0,
+      "Dashboard": 0,
+      "Outlet Settings": 0,
+      "Menu": 0,
+      "Orders": 0,
+      "Payswitch Queries": 0,
+      "Non-Payswitch Queries": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Printer": 0,
+      "Switchboard": 0,
+      "VoIP": 0,
+      "Reports": 0,
+      "Accounts": 0,
+      "Sales Query": 0,
+      "System issue": 0,
+      "Feedback About YUMBI": 0
     }
   },
   "subquery_daily": {
-    "2026-10-12": {
-      "Accounts | Documentation": 3,
-      "Dashboard | Store Settings": 1,
-      "EVouchers | Redemption query": 1,
-      "Non-Payswitch Queries | Payfast:Store Payout Query": 1,
-      "Orders | Order Details Confirmation": 1,
-      "POS | Failed Order": 1,
-      "POS | POS report": 1,
-      "Printer | Printer troubleshooting": 1,
-      "Switchboard | On-Boarding Follow Up": 1
-    },
     "2026-10-13": {
       "Accounts | Documentation": 2,
       "Dashboard | Campaign Related Query": 2,
