@@ -2,11 +2,11 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-11T08:24:52.542Z",
+  "last_synced": "2026-12-12T02:19:52.209Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-13",
-    "to": "2026-12-11"
+    "from": "2026-10-14",
+    "to": "2026-12-12"
   },
   "categories": [
     "Brand Customer Care",
@@ -31,34 +31,10 @@
     "Documentation",
     "Other",
     "Bug Report",
+    "Reporting",
     "Invoices and Statement Requests"
   ],
   "daily": {
-    "2026-10-13": {
-      "Brand Customer Care": 3,
-      "Delivery Provider": 4,
-      "EVouchers": 1,
-      "Accounts": 0,
-      "General": 4,
-      "Printer": 2,
-      "Reports": 4,
-      "Menu": 2,
-      "Non-Payswitch Queries": 1,
-      "OrderUp": 0,
-      "Payswitch Queries": 0,
-      "POS": 0,
-      "Outlet Settings": 8,
-      "Sales Query": 0,
-      "Dashboard": 2,
-      "Switchboard": 0,
-      "System issue": 0,
-      "Restaurants": 0,
-      "PaySwitch": 0,
-      "Documentation": 0,
-      "Other": 0,
-      "Bug Report": 0,
-      "Invoices and Statement Requests": 0
-    },
     "2026-10-14": {
       "Brand Customer Care": 7,
       "Delivery Provider": 5,
@@ -82,6 +58,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 1
     },
     "2026-10-15": {
@@ -107,6 +84,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-16": {
@@ -132,6 +110,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-17": {
@@ -157,6 +136,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-18": {
@@ -182,6 +162,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-19": {
@@ -207,6 +188,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-20": {
@@ -232,6 +214,7 @@
       "Documentation": 1,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-21": {
@@ -257,6 +240,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-22": {
@@ -282,6 +266,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 1,
       "Invoices and Statement Requests": 0
     },
     "2026-10-23": {
@@ -307,6 +292,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 1,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-24": {
@@ -332,6 +318,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-25": {
@@ -357,6 +344,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-26": {
@@ -382,6 +370,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-27": {
@@ -407,6 +396,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-28": {
@@ -432,6 +422,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-29": {
@@ -457,6 +448,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-30": {
@@ -482,6 +474,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-10-31": {
@@ -507,6 +500,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-01": {
@@ -532,6 +526,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-02": {
@@ -557,6 +552,7 @@
       "Documentation": 0,
       "Other": 1,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-03": {
@@ -582,6 +578,7 @@
       "Documentation": 1,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-04": {
@@ -607,6 +604,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-05": {
@@ -632,6 +630,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-06": {
@@ -657,6 +656,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-07": {
@@ -682,6 +682,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-08": {
@@ -707,6 +708,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-09": {
@@ -732,6 +734,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-10": {
@@ -757,6 +760,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-11": {
@@ -782,6 +786,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-12": {
@@ -807,6 +812,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-13": {
@@ -832,6 +838,7 @@
       "Documentation": 1,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-14": {
@@ -857,6 +864,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-15": {
@@ -882,6 +890,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-16": {
@@ -907,6 +916,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-17": {
@@ -932,6 +942,7 @@
       "Documentation": 1,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-18": {
@@ -957,6 +968,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-19": {
@@ -982,6 +994,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-20": {
@@ -1007,6 +1020,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-21": {
@@ -1032,6 +1046,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-22": {
@@ -1057,6 +1072,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-23": {
@@ -1082,6 +1098,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-24": {
@@ -1107,6 +1124,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-25": {
@@ -1132,6 +1150,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-26": {
@@ -1157,6 +1176,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-27": {
@@ -1182,6 +1202,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-28": {
@@ -1207,6 +1228,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-29": {
@@ -1232,6 +1254,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-11-30": {
@@ -1257,6 +1280,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-01": {
@@ -1282,6 +1306,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-02": {
@@ -1307,6 +1332,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-03": {
@@ -1332,6 +1358,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-04": {
@@ -1357,6 +1384,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-05": {
@@ -1382,6 +1410,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-06": {
@@ -1407,6 +1436,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-07": {
@@ -1432,6 +1462,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-08": {
@@ -1457,6 +1488,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-09": {
@@ -1482,6 +1514,7 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-10": {
@@ -1507,22 +1540,49 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     },
     "2026-12-11": {
-      "Brand Customer Care": 0,
-      "Delivery Provider": 0,
+      "Brand Customer Care": 3,
+      "Delivery Provider": 1,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
-      "Printer": 0,
+      "General": 5,
+      "Printer": 2,
       "Reports": 2,
       "Menu": 0,
       "Non-Payswitch Queries": 0,
       "OrderUp": 0,
       "Payswitch Queries": 0,
       "POS": 0,
-      "Outlet Settings": 1,
+      "Outlet Settings": 2,
+      "Sales Query": 0,
+      "Dashboard": 6,
+      "Switchboard": 1,
+      "System issue": 0,
+      "Restaurants": 2,
+      "PaySwitch": 0,
+      "Documentation": 0,
+      "Other": 0,
+      "Bug Report": 0,
+      "Reporting": 0,
+      "Invoices and Statement Requests": 0
+    },
+    "2026-12-12": {
+      "Brand Customer Care": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Accounts": 0,
+      "General": 0,
+      "Printer": 0,
+      "Reports": 0,
+      "Menu": 0,
+      "Non-Payswitch Queries": 0,
+      "OrderUp": 0,
+      "Payswitch Queries": 0,
+      "POS": 0,
+      "Outlet Settings": 0,
       "Sales Query": 0,
       "Dashboard": 0,
       "Switchboard": 0,
@@ -1532,21 +1592,11 @@
       "Documentation": 0,
       "Other": 0,
       "Bug Report": 0,
+      "Reporting": 0,
       "Invoices and Statement Requests": 0
     }
   },
   "subcategory_daily": {
-    "2026-10-13": {
-      "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 1,
-      "Outlet Settings | Restaurant Updates > Trading Times": 6,
-      "Printer | GSM Printer > Enablement": 1,
-      "Dashboard | Self Service > Refunds": 1,
-      "EVouchers | eVouchers > YUMBI": 1,
-      "Printer | GSM Printer > Replacement": 1,
-      "Outlet Settings | Restaurant Updates > Contacts": 1,
-      "Dashboard | Self Service > Out of Stock": 1,
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 4
-    },
     "2026-10-14": {
       "POS | POS Integration > Munch": 1,
       "EVouchers | eVouchers > WiGroup": 1,
@@ -1626,6 +1676,7 @@
       "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 2,
       "Outlet Settings | Restaurant Updates > Name Change": 1,
       "Restaurants | Restaurants > Configurations": 1,
+      "Reporting | Reporting > YUMBI Reports": 1,
       "Delivery Provider | Delivery Integration > Delivery Tribe": 1
     },
     "2026-10-23": {
@@ -2103,7 +2154,8 @@
       "Dashboard | Self Service > Out of Stock": 15,
       "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 2,
       "Delivery Provider | Delivery Integration > Delivery Tribe": 4,
-      "Printer | GSM Printer > Fault": 3,
+      "Printer | GSM Printer > Enablement": 1,
+      "Printer | GSM Printer > Fault": 2,
       "Outlet Settings | Restaurant Updates > Trading Times": 3,
       "POS | POS Integration > Munch": 1,
       "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 3,
@@ -2118,11 +2170,16 @@
       "Dashboard | Self Service > Delivery Zone Management": 1
     },
     "2026-12-11": {
-      "Outlet Settings | Restaurant Updates > Trading Times": 1
+      "Dashboard | Self Service > Out of Stock": 5,
+      "Printer | GSM Printer > RAM Collection": 1,
+      "Printer | GSM Printer > Fault": 1,
+      "Restaurants | Restaurants > Configurations": 2,
+      "Delivery Provider | Delivery Integration > Delivery Tribe": 1,
+      "Dashboard | Self Service > Access Request": 1,
+      "Outlet Settings | Restaurant Updates > Trading Times": 2
     }
   },
   "not_categorised_daily": {
-    "2026-10-13": 6,
     "2026-10-14": 6,
     "2026-10-15": 6,
     "2026-10-16": 5,
@@ -2179,8 +2236,9 @@
     "2026-12-06": 4,
     "2026-12-07": 16,
     "2026-12-08": 9,
-    "2026-12-09": 5,
+    "2026-12-09": 4,
     "2026-12-10": 22,
-    "2026-12-11": 5
+    "2026-12-11": 13,
+    "2026-12-12": 1
   }
 }
