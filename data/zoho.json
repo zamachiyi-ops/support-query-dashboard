@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-16T23:22:33.983Z",
+  "last_synced": "2026-12-17T05:24:45.638Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-19",
@@ -2187,6 +2187,7 @@
     "2026-12-13": 8,
     "2026-12-14": 4,
     "2026-12-15": 9,
-    "2026-12-16": 7
+    "2026-12-16": 7,
+    "2026-12-17": 3
   }
 }
