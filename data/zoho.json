@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-18T07:56:52.929Z",
+  "last_synced": "2026-12-18T14:50:23.249Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-20",
@@ -1427,7 +1427,7 @@
       "Dashboard": 7,
       "Switchboard": 1,
       "System issue": 0,
-      "Restaurants": 1,
+      "Restaurants": 0,
       "PaySwitch": 0,
       "Documentation": 0,
       "Other": 0,
@@ -1510,24 +1510,24 @@
       "Reporting": 0
     },
     "2026-12-18": {
-      "Brand Customer Care": 0,
+      "Brand Customer Care": 1,
       "Delivery Provider": 1,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
-      "Printer": 1,
+      "General": 1,
+      "Printer": 4,
       "Reports": 0,
-      "Menu": 0,
+      "Menu": 2,
       "Non-Payswitch Queries": 0,
       "OrderUp": 0,
       "Payswitch Queries": 0,
       "POS": 0,
-      "Outlet Settings": 0,
+      "Outlet Settings": 1,
       "Sales Query": 0,
-      "Dashboard": 3,
+      "Dashboard": 5,
       "Switchboard": 0,
-      "System issue": 0,
-      "Restaurants": 0,
+      "System issue": 1,
+      "Restaurants": 1,
       "PaySwitch": 0,
       "Documentation": 0,
       "Other": 0,
@@ -2094,7 +2094,6 @@
       "POS | POS Integration > Munch": 1,
       "Delivery Provider | Delivery Integration > Delivery Tribe": 6,
       "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 4,
-      "Restaurants | Restaurants > Configurations": 1,
       "Outlet Settings | Restaurant Updates > Contacts": 2,
       "Dashboard | Self Service > Delivery Zone Management": 1,
       "Printer | GSM Printer > Fault": 1
@@ -2128,7 +2127,10 @@
       "Printer | GSM Printer > Fault": 1
     },
     "2026-12-18": {
-      "Dashboard | Self Service > Out of Stock": 3,
+      "Restaurants | Restaurants > Configurations": 1,
+      "Outlet Settings | Restaurant Updates > Trading Times": 1,
+      "Printer | GSM Printer > Fault": 3,
+      "Dashboard | Self Service > Out of Stock": 5,
       "Delivery Provider | Delivery Integration > Delivery Tribe": 1,
       "Printer | GSM Printer > RAM Collection": 1
     }
@@ -2193,6 +2195,6 @@
     "2026-12-15": 8,
     "2026-12-16": 4,
     "2026-12-17": 17,
-    "2026-12-18": 4
+    "2026-12-18": 7
   }
 }
