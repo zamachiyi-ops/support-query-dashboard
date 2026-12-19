@@ -2,11 +2,11 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-19T19:39:05.052Z",
+  "last_synced": "2026-12-19T22:53:00.025Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-21",
-    "to": "2026-12-19"
+    "from": "2026-10-22",
+    "to": "2026-12-20"
   },
   "categories": [
     "Brand Customer Care",
@@ -34,31 +34,6 @@
     "Reporting"
   ],
   "daily": {
-    "2026-10-21": {
-      "Brand Customer Care": 7,
-      "Delivery Provider": 9,
-      "EVouchers": 2,
-      "Accounts": 0,
-      "General": 9,
-      "Printer": 3,
-      "Reports": 1,
-      "Menu": 0,
-      "Non-Payswitch Queries": 0,
-      "OrderUp": 0,
-      "Payswitch Queries": 2,
-      "POS": 0,
-      "Outlet Settings": 2,
-      "Sales Query": 0,
-      "Dashboard": 4,
-      "Switchboard": 2,
-      "System issue": 0,
-      "Restaurants": 0,
-      "PaySwitch": 1,
-      "Documentation": 0,
-      "Other": 0,
-      "Bug Report": 0,
-      "Reporting": 0
-    },
     "2026-10-22": {
       "Brand Customer Care": 3,
       "Delivery Provider": 1,
@@ -1533,20 +1508,34 @@
       "Other": 0,
       "Bug Report": 0,
       "Reporting": 0
+    },
+    "2026-12-20": {
+      "Brand Customer Care": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Accounts": 0,
+      "General": 0,
+      "Printer": 0,
+      "Reports": 0,
+      "Menu": 0,
+      "Non-Payswitch Queries": 0,
+      "OrderUp": 0,
+      "Payswitch Queries": 0,
+      "POS": 0,
+      "Outlet Settings": 0,
+      "Sales Query": 0,
+      "Dashboard": 0,
+      "Switchboard": 0,
+      "System issue": 0,
+      "Restaurants": 0,
+      "PaySwitch": 0,
+      "Documentation": 0,
+      "Other": 0,
+      "Bug Report": 0,
+      "Reporting": 0
     }
   },
   "subcategory_daily": {
-    "2026-10-21": {
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 9,
-      "EVouchers | eVouchers > YUMBI": 2,
-      "Printer | GSM Printer > Fault": 2,
-      "Dashboard | Self Service > Out of Stock": 2,
-      "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 1,
-      "Printer | GSM Printer > Replacement": 1,
-      "Dashboard | Self Service > Engage": 2,
-      "Outlet Settings | Restaurant Updates > Trading Times": 1,
-      "PaySwitch | PaySwitch > Online Payment Query": 1
-    },
     "2026-10-22": {
       "Dashboard | Self Service > Other": 3,
       "Dashboard | Self Service > Out of Stock": 7,
@@ -2133,7 +2122,6 @@
     }
   },
   "not_categorised_daily": {
-    "2026-10-21": 5,
     "2026-10-22": 5,
     "2026-10-23": 3,
     "2026-10-24": 6,
@@ -2192,6 +2180,6 @@
     "2026-12-16": 4,
     "2026-12-17": 17,
     "2026-12-18": 8,
-    "2026-12-19": 8
+    "2026-12-19": 9
   }
 }
