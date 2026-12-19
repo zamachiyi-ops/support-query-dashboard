@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-19T15:45:00.585Z",
+  "last_synced": "2026-12-19T19:39:05.052Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-21",
@@ -1510,12 +1510,12 @@
       "Reporting": 0
     },
     "2026-12-19": {
-      "Brand Customer Care": 1,
+      "Brand Customer Care": 3,
       "Delivery Provider": 1,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 2,
-      "Printer": 2,
+      "General": 3,
+      "Printer": 6,
       "Reports": 0,
       "Menu": 0,
       "Non-Payswitch Queries": 0,
@@ -1524,7 +1524,7 @@
       "POS": 0,
       "Outlet Settings": 1,
       "Sales Query": 0,
-      "Dashboard": 3,
+      "Dashboard": 5,
       "Switchboard": 0,
       "System issue": 0,
       "Restaurants": 0,
@@ -2124,10 +2124,12 @@
       "Printer | GSM Printer > RAM Collection": 1
     },
     "2026-12-19": {
+      "Printer | GSM Printer > Fault": 5,
+      "Dashboard | Self Service > Out of Stock": 4,
+      "Dashboard | Self Service > Access Request": 1,
+      "Printer | GSM Printer > Replacement": 1,
       "Outlet Settings | Restaurant Updates > Trading Times": 1,
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 1,
-      "Printer | GSM Printer > Fault": 2,
-      "Dashboard | Self Service > Out of Stock": 3
+      "Delivery Provider | Delivery Integration > Delivery Tribe": 1
     }
   },
   "not_categorised_daily": {
@@ -2190,6 +2192,6 @@
     "2026-12-16": 4,
     "2026-12-17": 17,
     "2026-12-18": 8,
-    "2026-12-19": 6
+    "2026-12-19": 8
   }
 }
