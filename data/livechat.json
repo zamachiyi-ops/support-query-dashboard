@@ -1,11 +1,11 @@
 {
   "source": "LiveChat",
   "measure": "Tag uses (one chat can have more than one tag)",
-  "last_synced": "2026-12-20T19:30:39.325Z",
+  "last_synced": "2026-12-20T22:59:17.310Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-22",
-    "to": "2026-12-20"
+    "from": "2026-10-23",
+    "to": "2026-12-21"
   },
   "categories": [
     "Order tracking & updates",
@@ -20,18 +20,6 @@
     "Store/merchant queries"
   ],
   "daily": {
-    "2026-10-22": {
-      "Order tracking & updates": 114,
-      "Complaints": 21,
-      "Refunds & payments": 28,
-      "Vouchers & promo codes": 12,
-      "How to order": 2,
-      "Account & login": 5,
-      "General & feedback": 2,
-      "Delivery address": 1,
-      "Store & menu info": 5,
-      "Store/merchant queries": 0
-    },
     "2026-10-23": {
       "Order tracking & updates": 519,
       "Complaints": 96,
@@ -729,13 +717,25 @@
       "Store/merchant queries": 0
     },
     "2026-12-20": {
-      "Order tracking & updates": 276,
-      "Complaints": 50,
-      "Refunds & payments": 43,
+      "Order tracking & updates": 288,
+      "Complaints": 52,
+      "Refunds & payments": 46,
       "Vouchers & promo codes": 8,
       "How to order": 6,
-      "Account & login": 8,
+      "Account & login": 9,
       "General & feedback": 1,
+      "Delivery address": 0,
+      "Store & menu info": 0,
+      "Store/merchant queries": 0
+    },
+    "2026-12-21": {
+      "Order tracking & updates": 0,
+      "Complaints": 0,
+      "Refunds & payments": 0,
+      "Vouchers & promo codes": 0,
+      "How to order": 0,
+      "Account & login": 0,
+      "General & feedback": 0,
       "Delivery address": 0,
       "Store & menu info": 0,
       "Store/merchant queries": 0
