@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-26T02:50:15.496Z",
+  "last_synced": "2026-12-26T09:37:32.066Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-28",
@@ -1326,7 +1326,7 @@
       "EVouchers": 0,
       "Accounts": 0,
       "General": 2,
-      "Printer": 1,
+      "Printer": 0,
       "Reports": 0,
       "Menu": 1,
       "Non-Payswitch Queries": 0,
@@ -1371,7 +1371,7 @@
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
+      "General": 2,
       "Printer": 0,
       "Reports": 0,
       "Menu": 0,
@@ -1404,7 +1404,7 @@
       "POS": 0,
       "Outlet Settings": 0,
       "Sales Query": 0,
-      "Dashboard": 0,
+      "Dashboard": 4,
       "Switchboard": 0,
       "System issue": 0,
       "PaySwitch": 0,
@@ -1967,7 +1967,6 @@
     "2026-12-23": {
       "Dashboard | Self Service > Out of Stock": 5,
       "Outlet Settings | Restaurant Updates > Trading Times": 2,
-      "Printer | GSM Printer > Replacement": 1,
       "Delivery Provider | Delivery Integration > Skedadel": 1,
       "Restaurants | Restaurants > Configurations": 1,
       "Dashboard | Self Service > Engage": 1,
@@ -1990,6 +1989,10 @@
       "Dashboard | Self Service > Delivery Zone Management": 1,
       "Dashboard | Self Service > Enablement/Disablement": 1,
       "Outlet Settings | Restaurant Updates > Trading Times": 1
+    },
+    "2026-12-26": {
+      "Dashboard | Self Service > Out of Stock": 3,
+      "Dashboard | Self Service > Enablement/Disablement": 1
     }
   },
   "not_categorised_daily": {
@@ -2051,6 +2054,7 @@
     "2026-12-22": 4,
     "2026-12-23": 6,
     "2026-12-24": 4,
-    "2026-12-25": 4
+    "2026-12-25": 2,
+    "2026-12-26": 1
   }
 }
