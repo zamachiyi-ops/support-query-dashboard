@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-27T00:28:27.148Z",
+  "last_synced": "2026-12-27T06:57:10.270Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-29",
@@ -1402,7 +1402,7 @@
       "OrderUp": 0,
       "Payswitch Queries": 0,
       "POS": 0,
-      "Outlet Settings": 0,
+      "Outlet Settings": 1,
       "Sales Query": 0,
       "Dashboard": 0,
       "Switchboard": 0,
@@ -1983,6 +1983,9 @@
       "Dashboard | Self Service > Out of Stock": 7,
       "Printer | GSM Printer > Fault": 1,
       "Dashboard | Self Service > Enablement/Disablement": 1
+    },
+    "2026-12-27": {
+      "Outlet Settings | Restaurant Updates > Trading Times": 1
     }
   },
   "not_categorised_daily": {
@@ -2044,6 +2047,7 @@
     "2026-12-23": 6,
     "2026-12-24": 4,
     "2026-12-25": 2,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-27": 3
   }
 }
