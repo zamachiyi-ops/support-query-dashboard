@@ -1,7 +1,7 @@
 {
   "source": "LiveChat",
   "measure": "Tag uses (one chat can have more than one tag)",
-  "last_synced": "2026-12-28T10:42:20.539Z",
+  "last_synced": "2026-12-28T21:17:34.597Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-10-30",
@@ -729,13 +729,13 @@
       "Store/merchant queries": 0
     },
     "2026-12-28": {
-      "Order tracking & updates": 18,
-      "Complaints": 4,
-      "Refunds & payments": 3,
-      "Vouchers & promo codes": 8,
-      "How to order": 2,
+      "Order tracking & updates": 120,
+      "Complaints": 26,
+      "Refunds & payments": 26,
+      "Vouchers & promo codes": 14,
+      "How to order": 3,
       "Account & login": 0,
-      "General & feedback": 0,
+      "General & feedback": 1,
       "Delivery address": 0,
       "Store & menu info": 0,
       "Store/merchant queries": 0
