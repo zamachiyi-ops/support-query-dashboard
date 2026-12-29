@@ -2,11 +2,11 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2026-12-29T16:21:26.379Z",
+  "last_synced": "2026-12-29T22:38:16.589Z",
   "timezone": "Africa/Johannesburg",
   "range": {
-    "from": "2026-10-31",
-    "to": "2026-12-29"
+    "from": "2026-11-01",
+    "to": "2026-12-30"
   },
   "categories": [
     "Brand Customer Care",
@@ -32,29 +32,6 @@
     "Other"
   ],
   "daily": {
-    "2026-10-31": {
-      "Brand Customer Care": 5,
-      "Delivery Provider": 1,
-      "EVouchers": 1,
-      "Accounts": 0,
-      "General": 1,
-      "Printer": 0,
-      "Reports": 0,
-      "Menu": 1,
-      "Non-Payswitch Queries": 0,
-      "OrderUp": 0,
-      "Payswitch Queries": 1,
-      "POS": 0,
-      "Outlet Settings": 6,
-      "Sales Query": 0,
-      "Dashboard": 4,
-      "Switchboard": 0,
-      "System issue": 0,
-      "Restaurants": 0,
-      "PaySwitch": 2,
-      "Documentation": 0,
-      "Other": 0
-    },
     "2026-11-01": {
       "Brand Customer Care": 3,
       "Delivery Provider": 0,
@@ -1404,24 +1381,39 @@
       "POS": 1,
       "Outlet Settings": 2,
       "Sales Query": 0,
-      "Dashboard": 4,
+      "Dashboard": 5,
       "Switchboard": 0,
       "System issue": 0,
       "Restaurants": 2,
       "PaySwitch": 0,
       "Documentation": 0,
       "Other": 0
+    },
+    "2026-12-30": {
+      "Brand Customer Care": 0,
+      "Delivery Provider": 0,
+      "EVouchers": 0,
+      "Accounts": 0,
+      "General": 0,
+      "Printer": 0,
+      "Reports": 0,
+      "Menu": 0,
+      "Non-Payswitch Queries": 0,
+      "OrderUp": 0,
+      "Payswitch Queries": 0,
+      "POS": 0,
+      "Outlet Settings": 0,
+      "Sales Query": 0,
+      "Dashboard": 0,
+      "Switchboard": 0,
+      "System issue": 0,
+      "Restaurants": 0,
+      "PaySwitch": 0,
+      "Documentation": 0,
+      "Other": 0
     }
   },
   "subcategory_daily": {
-    "2026-10-31": {
-      "PaySwitch | PaySwitch > Online Payment Query": 2,
-      "Dashboard | Self Service > Out of Stock": 4,
-      "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 4,
-      "EVouchers | eVouchers > YUMBI": 1,
-      "Delivery Provider | Delivery Integration > Delivery Tribe": 1,
-      "Outlet Settings | Restaurant Updates > Trading Times": 2
-    },
     "2026-11-01": {
       "Outlet Settings | Restaurant Updates > Custom Delivery Zones": 2,
       "Dashboard | Self Service > Out of Stock": 7,
@@ -1982,6 +1974,7 @@
       "Outlet Settings | Restaurant Updates > Failed Order Number": 1
     },
     "2026-12-29": {
+      "Dashboard | Self Service > Delivery Zone Management": 1,
       "Outlet Settings | Restaurant Updates > Delivery Zone Settings": 1,
       "Dashboard | Self Service > Out of Stock": 3,
       "Outlet Settings | Restaurant Updates > Trading Times": 1,
@@ -1992,7 +1985,6 @@
     }
   },
   "not_categorised_daily": {
-    "2026-10-31": 4,
     "2026-11-01": 8,
     "2026-11-02": 8,
     "2026-11-03": 4,
