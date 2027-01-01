@@ -1,7 +1,7 @@
 {
   "source": "Call log",
   "measure": "Calls logged on the call disposition form (one call counts once)",
-  "last_synced": "2027-01-01T01:53:38.916Z",
+  "last_synced": "2027-01-01T09:42:51.137Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-11-03",
