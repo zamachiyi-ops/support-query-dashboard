@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2027-01-01T03:39:37.846Z",
+  "last_synced": "2027-01-01T12:25:27.074Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-11-03",
@@ -1312,7 +1312,7 @@
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 65,
+      "General": 66,
       "Printer": 1,
       "Reports": 1,
       "Menu": 0,
@@ -1322,7 +1322,7 @@
       "POS": 0,
       "Outlet Settings": 2,
       "Sales Query": 0,
-      "Dashboard": 9,
+      "Dashboard": 10,
       "Switchboard": 0,
       "System issue": 0,
       "PaySwitch": 1,
@@ -1330,11 +1330,11 @@
       "Documentation": 0
     },
     "2027-01-01": {
-      "Brand Customer Care": 0,
+      "Brand Customer Care": 1,
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 0,
+      "General": 2,
       "Printer": 0,
       "Reports": 0,
       "Menu": 0,
@@ -1344,7 +1344,7 @@
       "POS": 0,
       "Outlet Settings": 0,
       "Sales Query": 0,
-      "Dashboard": 0,
+      "Dashboard": 2,
       "Switchboard": 0,
       "System issue": 0,
       "PaySwitch": 0,
@@ -1916,10 +1916,13 @@
     "2026-12-31": {
       "Dashboard | Self Service > Enablement/Disablement": 3,
       "PaySwitch | PaySwitch > Online Payment Query": 1,
+      "Dashboard | Self Service > Access Request": 3,
       "Dashboard | Self Service > Out of Stock": 4,
-      "Dashboard | Self Service > Access Request": 2,
       "Printer | GSM Printer > Fault": 1,
       "Outlet Settings | Restaurant Updates > Payment Methods": 2
+    },
+    "2027-01-01": {
+      "Dashboard | Self Service > Enablement/Disablement": 2
     }
   },
   "not_categorised_daily": {
@@ -1981,7 +1984,7 @@
     "2026-12-28": 4,
     "2026-12-29": 2,
     "2026-12-30": 9,
-    "2026-12-31": 4,
-    "2027-01-01": 2
+    "2026-12-31": 2,
+    "2027-01-01": 1
   }
 }
