@@ -2,7 +2,7 @@
   "source": "Zoho Desk",
   "department": "Customer Support",
   "measure": "Tickets created, by ticket classification (one ticket counts once)",
-  "last_synced": "2027-01-01T12:25:27.074Z",
+  "last_synced": "2027-01-01T20:44:35.244Z",
   "timezone": "Africa/Johannesburg",
   "range": {
     "from": "2026-11-03",
@@ -1330,13 +1330,13 @@
       "Documentation": 0
     },
     "2027-01-01": {
-      "Brand Customer Care": 1,
+      "Brand Customer Care": 3,
       "Delivery Provider": 0,
       "EVouchers": 0,
       "Accounts": 0,
-      "General": 2,
+      "General": 5,
       "Printer": 0,
-      "Reports": 0,
+      "Reports": 1,
       "Menu": 0,
       "Non-Payswitch Queries": 0,
       "OrderUp": 0,
@@ -1344,7 +1344,7 @@
       "POS": 0,
       "Outlet Settings": 0,
       "Sales Query": 0,
-      "Dashboard": 2,
+      "Dashboard": 4,
       "Switchboard": 0,
       "System issue": 0,
       "PaySwitch": 0,
@@ -1922,6 +1922,7 @@
       "Outlet Settings | Restaurant Updates > Payment Methods": 2
     },
     "2027-01-01": {
+      "Dashboard | Self Service > Out of Stock": 2,
       "Dashboard | Self Service > Enablement/Disablement": 2
     }
   },
@@ -1985,6 +1986,6 @@
     "2026-12-29": 2,
     "2026-12-30": 9,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 4
   }
 }
